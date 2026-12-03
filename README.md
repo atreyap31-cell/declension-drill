@@ -1,6 +1,6 @@
 # Declension Drill
 
-A study guide and quiz for Latin noun paradigms, declensions 1–3, and adjectives with their degrees of comparison.
+A study guide and quiz for Latin noun paradigms, declensions 1–3, adjectives with their degrees of comparison, and the future tense.
 
 **Live site:** https://atreyap31-cell.github.io/declension-drill/
 
@@ -15,6 +15,7 @@ A study guide and quiz for Latin noun paradigms, declensions 1–3, and adjectiv
 | **Decline a Noun** | Fill a full twelve-cell paradigm for a real word. |
 | **Decoder** | Reverse lookup: given an ending, every case it could be. |
 | **Adjectives** | The same toolkit for adjectives: identify the pattern or degree, 1st/2nd, 3rd and comparative charts, an ending drill, full M./F./N. declension of positive, comparative and superlative adjectives laid out like the paper chart (arrows allowed for repeated forms), a four-chart practice test (one positive, comparative, superlative and irregular), a degrees drill (regular, `-er`, `-lis`, irregular), and an adjective ending decoder. |
+| **Future Tense** | Active future for the 1st, 2nd, 3rd, 3rd `-iō` and 4th conjugations plus `sum`: rules and traps, ending and model-verb charts with cover mode, an ending drill, conjugate-a-verb over 50 verbs, a present-or-future spotter, and a practice test with one verb per conjugation. |
 
 Score and a running list of missed cells are kept in `localStorage`, so progress persists per browser.
 

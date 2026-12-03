@@ -249,6 +249,7 @@ input[type="text"]:focus{outline:none; border-color:var(--accent); box-shadow:0 
     <button role="tab" data-view="decline" aria-selected="false">Decline a Noun</button>
     <button role="tab" data-view="decode" aria-selected="false">Decoder</button>
     <button role="tab" data-view="adj" aria-selected="false">Adjectives</button>
+    <button role="tab" data-view="fut" aria-selected="false">Future Tense</button>
   </nav>
 </header>
 
@@ -809,6 +810,192 @@ input[type="text"]:focus{outline:none; border-color:var(--accent); box-shadow:0 
       <p style="font-size:14px"><b class="lat">-ius</b> &mdash; comparative neuter nom./acc. sg. (<span class="lat">longius</span>). It is never a 2nd-declension ending.</p>
       <p style="font-size:14px"><b class="lat">-ī</b> &mdash; 1st/2nd gen. sg. or nom. pl. masculine, or 3rd dat. and abl. sg. in every gender.</p>
     </div>
+  </div>
+</section>
+
+<!-- ============ FUTURE TENSE ============ -->
+<section class="view" id="v-fut">
+  <div class="spread">
+    <div class="stack-sm">
+      <p class="eyebrow">Verbs &middot; Chapter 14</p>
+      <h2 style="font-size:24px;font-weight:700">Future tense</h2>
+    </div>
+    <div class="row keys">
+      <span class="tiny">Macron keys</span>
+      <button class="btn" type="button" data-ains="&#257;">&#257;</button>
+      <button class="btn" type="button" data-ains="&#275;">&#275;</button>
+      <button class="btn" type="button" data-ains="&#299;">&#299;</button>
+      <button class="btn" type="button" data-ains="&#333;">&#333;</button>
+      <button class="btn" type="button" data-ains="&#363;">&#363;</button>
+      <label class="toggle"><input type="checkbox" id="f-strict"> Require macrons</label>
+    </div>
+  </div>
+  <p class="lede">Two sets of endings cover every regular verb. The 1st and 2nd conjugations add <b class="lat">-bō</b>
+    to the stem vowel; the 3rd, 3rd -iō and 4th switch to <b class="lat">-am, -ēs</b>. <span class="lat">sum</span>
+    is the one irregular here.</p>
+
+  <div class="seg" id="f-modes" role="tablist">
+    <button role="tab" data-m="rules" aria-selected="true">Rules</button>
+    <button role="tab" data-m="charts" aria-selected="false">Charts</button>
+    <button role="tab" data-m="drill" aria-selected="false">Ending drill</button>
+    <button role="tab" data-m="conj" aria-selected="false">Conjugate</button>
+    <button role="tab" data-m="tense" aria-selected="false">Present or future?</button>
+    <button role="tab" data-m="test" aria-selected="false">Practice test</button>
+  </div>
+
+  <!-- rules -->
+  <div class="a-pane" data-pane="rules">
+    <div class="panel stack">
+      <h2>Four rules for the future</h2>
+      <ol class="rules">
+        <li><span class="num">1</span><div>
+          <b>Find the family from the infinitive.</b>
+          <div class="why"><span class="lat">-āre</span> or long <span class="lat">-ēre</span> (<span class="lat">portāre, monēre</span>) &rarr; the <b class="lat">-bō</b> family. Short <span class="lat">-ere</span> or <span class="lat">-īre</span> (<span class="lat">cadere, facere, dormīre</span>) &rarr; the <b class="lat">-am</b> family. <span class="lat">monēre</span> and <span class="lat">cadere</span> differ only by a macron, so learn the infinitive with the verb.</div>
+        </div></li>
+        <li><span class="num">2</span><div>
+          <b>The -bō family: stem vowel + bō, bis, bit, bimus, bitis, bunt.</b>
+          <div class="why"><span class="lat">portā-bō, portā-bis, portā-bit</span> &middot; <span class="lat">monē-bō, monē-bis, monē-bit</span>. Every form has a <b>b</b>.</div>
+        </div></li>
+        <li><span class="num">3</span><div>
+          <b>The -am family: -am first, then ē everywhere else.</b>
+          <div class="why"><span class="lat">cadam, cadēs, cadet, cadēmus, cadētis, cadent</span>. The 3rd -iō and 4th keep their i: <span class="lat">faciam, faciēs &middot; dormiam, dormiēs</span>. The e is short before final -t and -nt (<span class="lat">cadet, cadent</span>).</div>
+        </div></li>
+        <li><span class="num">4</span><div>
+          <b>sum: erō, eris, erit, erimus, eritis, erunt.</b>
+          <div class="why">These are the -bō endings with the b taken out.</div>
+        </div></li>
+      </ol>
+    </div>
+    <div class="grid2">
+      <div class="panel stack-sm">
+        <h3>Present or future? The traps</h3>
+        <p class="muted" style="font-size:14px"><b class="lat">cadēs</b> (future, 3rd) looks like <b class="lat">monēs</b> (present, 2nd). So do <span class="lat">cadet / monet</span> and <span class="lat">cadent / monent</span>. Check the conjugation before you translate.</p>
+        <p class="muted" style="font-size:14px"><b class="lat">cadis</b> vs <b class="lat">cadēs</b>: short i is present, long ē is future.</p>
+        <p class="muted" style="font-size:14px"><b class="lat">dormīs</b> vs <b class="lat">dormiēs</b>: the 4th-conjugation future keeps the i <em>and</em> adds ē.</p>
+        <p class="muted" style="font-size:14px"><b class="lat">-am</b> in the 1st person singular means future in the 3rd, 3rd -iō and 4th: <span class="lat">cadam</span> = I will fall. The present is <span class="lat">cadō</span>.</p>
+      </div>
+      <div class="panel stack-sm">
+        <h3>Endings at a glance</h3>
+        <div class="tablewrap" style="border:0">
+          <table class="famtable">
+            <thead><tr><th class="case"></th><th class="case" style="width:auto">1st &amp; 2nd</th><th class="case" style="width:auto">3rd, 3rd -iō, 4th</th><th class="case" style="width:auto">sum</th></tr></thead>
+            <tbody>
+              <tr><th class="case">1st sg.</th><td>-bō</td><td class="lat">-am</td><td class="lat">erō</td></tr>
+              <tr><th class="case">2nd sg.</th><td>-bis</td><td class="lat">-ēs</td><td class="lat">eris</td></tr>
+              <tr><th class="case">3rd sg.</th><td>-bit</td><td class="lat">-et</td><td class="lat">erit</td></tr>
+              <tr><th class="case">1st pl.</th><td>-bimus</td><td class="lat">-ēmus</td><td class="lat">erimus</td></tr>
+              <tr><th class="case">2nd pl.</th><td>-bitis</td><td class="lat">-ētis</td><td class="lat">eritis</td></tr>
+              <tr><th class="case">3rd pl.</th><td>-bunt</td><td class="lat">-ent</td><td class="lat">erunt</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- charts -->
+  <div class="a-pane hidden" data-pane="charts">
+    <div class="spread">
+      <p class="tiny">Model verbs from class: <span class="lat">cadō, faciō, dormiō</span>, plus <span class="lat">portō</span> and <span class="lat">moneō</span>.</p>
+      <label class="toggle"><input type="checkbox" id="f-hide"> Cover endings (hover a cell to peek)</label>
+    </div>
+    <div class="stack" id="f-chart-host" style="gap:16px"></div>
+  </div>
+
+  <!-- ending drill -->
+  <div class="a-pane hidden" data-pane="drill">
+    <div class="spread">
+      <div class="filters" id="fd-filters">
+        <label class="toggle"><input type="checkbox" data-c="c1" checked> 1st</label>
+        <label class="toggle"><input type="checkbox" data-c="c2" checked> 2nd</label>
+        <label class="toggle"><input type="checkbox" data-c="c3" checked> 3rd</label>
+        <label class="toggle"><input type="checkbox" data-c="c3i" checked> 3rd -iō</label>
+        <label class="toggle"><input type="checkbox" data-c="c4" checked> 4th</label>
+        <label class="toggle"><input type="checkbox" data-c="sum" checked> sum</label>
+      </div>
+      <div class="streakdots" id="fd-dots" aria-label="recent answers"></div>
+    </div>
+    <div class="stage">
+      <div class="prompt">
+        <div class="sub" id="fd-tag"></div>
+        <div class="ask" id="fd-ask"></div>
+        <div class="sub" id="fd-sub"></div>
+      </div>
+      <form class="answer" id="fd-form" autocomplete="off">
+        <input type="text" id="fd-input" placeholder="-bō" aria-label="Your answer" spellcheck="false">
+        <button class="btn primary" type="submit" id="fd-submit">Check</button>
+        <button class="btn ghost" type="button" id="fd-skip">Show me</button>
+      </form>
+      <div class="verdict hidden" id="fd-verdict"></div>
+    </div>
+  </div>
+
+  <!-- conjugate -->
+  <div class="a-pane hidden" data-pane="conj">
+    <div class="spread">
+      <div class="filters" id="fc-filters">
+        <label class="toggle"><input type="checkbox" data-c="c1" checked> 1st</label>
+        <label class="toggle"><input type="checkbox" data-c="c2" checked> 2nd</label>
+        <label class="toggle"><input type="checkbox" data-c="c3" checked> 3rd</label>
+        <label class="toggle"><input type="checkbox" data-c="c3i" checked> 3rd -iō</label>
+        <label class="toggle"><input type="checkbox" data-c="c4" checked> 4th</label>
+        <label class="toggle"><input type="checkbox" data-c="sum" checked> sum</label>
+      </div>
+      <div class="row">
+        <button class="btn" id="fc-new">New verb</button>
+        <button class="btn primary" id="fc-check">Check all</button>
+      </div>
+    </div>
+    <div class="panel stack">
+      <div class="spread">
+        <div class="stack-sm">
+          <div class="lat" id="fc-entry" style="font-size:26px;font-weight:600"></div>
+          <div class="tiny" id="fc-meta"></div>
+        </div>
+        <span class="tiny" id="fc-score"></span>
+      </div>
+      <div class="tablewrap" style="border:0">
+        <table class="declgrid adjgrid" id="fc-grid"></table>
+      </div>
+    </div>
+  </div>
+
+  <!-- present or future -->
+  <div class="a-pane hidden" data-pane="tense">
+    <div class="stage">
+      <div class="spread"><span class="tiny">Is this form present or future?</span><span class="tiny" id="fp-tally">0 / 0</span></div>
+      <div class="prompt">
+        <div class="sub" id="fp-entry"></div>
+        <div class="ask lat" id="fp-form"></div>
+      </div>
+      <div class="opts" id="fp-opts">
+        <button class="opt" data-t="pres">Present</button>
+        <button class="opt" data-t="fut">Future</button>
+      </div>
+      <div class="verdict hidden" id="fp-verdict"></div>
+      <div class="row"><button class="btn primary" id="fp-next">Next form</button></div>
+    </div>
+  </div>
+
+  <!-- practice test -->
+  <div class="a-pane hidden" data-pane="test">
+    <div class="spread">
+      <div class="stack-sm">
+        <h2 style="font-size:20px;font-weight:600">Practice test</h2>
+        <p class="tiny" style="max-width:62ch">One verb from each conjugation (1st, 2nd, 3rd, 3rd -iō, 4th) plus <span class="lat">sum</span>.
+          Fill in the whole future tense, then submit.</p>
+      </div>
+      <div class="row">
+        <button class="btn" id="ft-new">New test</button>
+        <button class="btn primary" id="ft-submit">Submit test</button>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="tablewrap" style="border:0">
+        <table class="declgrid adjgrid" id="ft-grid"></table>
+      </div>
+    </div>
+    <div class="verdict hidden" id="ft-result"></div>
   </div>
 </section>
 
@@ -1864,9 +2051,257 @@ $("#ae-buttons").addEventListener("click",function(e){
 });
 $("#ae-reveal").addEventListener("click",function(){ aeShown=!aeShown; aeRender(); });
 
+/* ---------- future tense ---------- */
+var PERS=["1s","2s","3s","1p","2p","3p"];
+var PL={"1s":"1st sg.","2s":"2nd sg.","3s":"3rd sg.","1p":"1st pl.","2p":"2nd pl.","3p":"3rd pl."};
+var PFULL={"1s":"1st person singular","2s":"2nd person singular","3s":"3rd person singular",
+  "1p":"1st person plural","2p":"2nd person plural","3p":"3rd person plural"};
+var PENG=["I will","you will","he/she/it will","we will","you (pl.) will","they will"];
+// endings are what follows the base (port-, mon-, cad-, fac-, dorm-); sum has no base
+var CJ={
+ c1:{short:"1st",col:"c1",fut:["ābō","ābis","ābit","ābimus","ābitis","ābunt"],pres:["ō","ās","at","āmus","ātis","ant"]},
+ c2:{short:"2nd",col:"c2",fut:["ēbō","ēbis","ēbit","ēbimus","ēbitis","ēbunt"],pres:["eō","ēs","et","ēmus","ētis","ent"]},
+ c3:{short:"3rd",col:"c3",fut:["am","ēs","et","ēmus","ētis","ent"],pres:["ō","is","it","imus","itis","unt"]},
+ c3i:{short:"3rd -iō",col:"c3",fut:["iam","iēs","iet","iēmus","iētis","ient"],pres:["iō","is","it","imus","itis","iunt"]},
+ c4:{short:"4th",col:"cn",fut:["iam","iēs","iet","iēmus","iētis","ient"],pres:["iō","īs","it","īmus","ītis","iunt"]},
+ sum:{short:"sum",col:"c1",fut:["erō","eris","erit","erimus","eritis","erunt"],pres:["sum","es","est","sumus","estis","sunt"]}
+};
+var FKEYS=["c1","c2","c3","c3i","c4","sum"];
+function V(v,inf,b,c,gl){return {v:v,inf:inf,b:b,c:c,gl:gl}}
+var VERBS=[
+ V("portō","portāre","port","c1","carry"),V("amō","amāre","am","c1","love"),V("labōrō","labōrāre","labōr","c1","work"),
+ V("ambulō","ambulāre","ambul","c1","walk"),V("nāvigō","nāvigāre","nāvig","c1","sail"),V("spectō","spectāre","spect","c1","watch"),
+ V("clāmō","clāmāre","clām","c1","shout"),V("intrō","intrāre","intr","c1","enter"),V("habitō","habitāre","habit","c1","live"),
+ V("parō","parāre","par","c1","prepare"),V("vocō","vocāre","voc","c1","call"),V("nārrō","nārrāre","nārr","c1","tell"),
+ V("moneō","monēre","mon","c2","warn"),V("videō","vidēre","vid","c2","see"),V("habeō","habēre","hab","c2","have"),
+ V("timeō","timēre","tim","c2","fear"),V("maneō","manēre","man","c2","remain"),V("rīdeō","rīdēre","rīd","c2","laugh"),
+ V("sedeō","sedēre","sed","c2","sit"),V("iubeō","iubēre","iub","c2","order"),V("terreō","terrēre","terr","c2","frighten"),
+ V("respondeō","respondēre","respond","c2","reply"),V("taceō","tacēre","tac","c2","be quiet"),
+ V("cadō","cadere","cad","c3","fall"),V("regō","regere","reg","c3","rule"),V("dūcō","dūcere","dūc","c3","lead"),
+ V("dīcō","dīcere","dīc","c3","say"),V("mittō","mittere","mitt","c3","send"),V("scrībō","scrībere","scrīb","c3","write"),
+ V("legō","legere","leg","c3","read"),V("currō","currere","curr","c3","run"),V("bibō","bibere","bib","c3","drink"),
+ V("vincō","vincere","vinc","c3","conquer, win"),V("petō","petere","pet","c3","seek, attack"),V("discō","discere","disc","c3","learn"),
+ V("faciō","facere","fac","c3i","make, do"),V("capiō","capere","cap","c3i","take, capture"),V("fugiō","fugere","fug","c3i","flee"),
+ V("iaciō","iacere","iac","c3i","throw"),V("cupiō","cupere","cup","c3i","want"),V("accipiō","accipere","accip","c3i","receive"),
+ V("dormiō","dormīre","dorm","c4","sleep"),V("audiō","audīre","aud","c4","hear"),V("veniō","venīre","ven","c4","come"),
+ V("sciō","scīre","sc","c4","know"),V("pūniō","pūnīre","pūn","c4","punish"),V("inveniō","invenīre","inven","c4","find"),
+ V("aperiō","aperīre","aper","c4","open"),V("custōdiō","custōdīre","custōd","c4","guard"),
+ V("sum","esse","","sum","be")
+];
+var FMODEL={c1:"portō",c2:"moneō",c3:"cadō",c3i:"faciō",c4:"dormiō",sum:"sum"};
+function vByName(n){return VERBS.filter(function(v){return v.v===n})[0]}
+function fut(v,i){return v.b+CJ[v.c].fut[i]}
+function pres(v,i){return v.b+CJ[v.c].pres[i]}
+function fEntry(v){return v.v+", "+v.inf}
+function fStrict(){return $("#f-strict").checked}
+function fOn(sel){
+  var on=$$(sel+" input[data-c]").filter(function(i){return i.checked}).map(function(i){return i.dataset.c});
+  return on.length?on:FKEYS;
+}
+function fScore(right,asked){
+  S.total+=asked; S.right+=right;
+  S.streak = (right===asked && asked>0) ? S.streak+1 : 0;
+  if(S.streak>S.best)S.best=S.streak;
+  paint(); save();
+}
+function fMark(inp,sol,want,strict){
+  var ok=!!inp.value.trim() && norm(inp.value,strict)===norm(want,strict);
+  inp.classList.toggle("ok",ok); inp.classList.toggle("bad",!ok);
+  sol.textContent = ok ? "✓" : want;
+  sol.style.color = ok ? "var(--ok)" : "var(--bad)";
+  return ok;
+}
+
+/* modes and macron keys */
+$("#f-modes").addEventListener("click",function(e){
+  var b=e.target.closest("button[data-m]"); if(!b)return;
+  $$("#f-modes button").forEach(function(x){x.setAttribute("aria-selected",String(x===b));});
+  $$("#v-fut .a-pane").forEach(function(p){p.classList.toggle("hidden",p.dataset.pane!==b.dataset.m);});
+  if(b.dataset.m==="drill")setTimeout(function(){if(!$("#fd-input").disabled)$("#fd-input").focus()},40);
+});
+$("#v-fut").addEventListener("focusin",function(e){
+  if(e.target.matches('input[type="text"]'))aLast=e.target;
+});
+
+/* charts */
+function fChart(title,cell){
+  var h='<div class="tablewrap"><table><caption>'+title+'</caption><thead><tr><th class="case"></th>'+
+    FKEYS.map(function(c){
+      return '<th class="case" style="width:auto;text-align:center">'+CJ[c].short+
+        '<br><span class="lat" style="text-transform:none;letter-spacing:0;font-size:13px">'+FMODEL[c]+'</span></th>';
+    }).join("")+'</tr></thead><tbody>';
+  PERS.forEach(function(p,i){
+    h+='<tr><th class="case">'+PL[p]+'</th>'+FKEYS.map(function(c){
+      return '<td class="end col-'+CJ[c].col+'" tabindex="0"><span class="endv lat">'+cell(c,i)+'</span></td>';
+    }).join("")+'</tr>';
+  });
+  return h+'</tbody></table></div>';
+}
+$("#f-chart-host").innerHTML=
+  fChart("Future endings",function(c,i){return c==="sum"?CJ.sum.fut[i]:"-"+CJ[c].fut[i]})+
+  fChart("Model verbs",function(c,i){return fut(vByName(FMODEL[c]),i)});
+$("#f-hide").addEventListener("change",function(e){
+  $$("#f-chart-host .tablewrap").forEach(function(t){t.classList.toggle("hide-ends",e.target.checked);});
+});
+
+/* ending drill */
+var fdCur=null,fdDone=false,fdDots=[];
+function fdCell(c,i){
+  var e=CJ[c].fut[i];
+  if(c==="sum")return {e:e};
+  // also accept the ending without the stem vowel (-bitis) or without the i (-ētis)
+  return {e:"-"+e,alt:(c==="c3")?[]:["-"+e.slice(1)]};
+}
+function fdNew(){
+  var on=fOn("#fd-filters"), q, guard=0;
+  do{ q={c:pick(on),i:Math.floor(Math.random()*6)}; }
+  while(fdCur&&q.c===fdCur.c&&q.i===fdCur.i&&guard++<12);
+  fdCur=q; fdDone=false;
+  var m=vByName(FMODEL[q.c]);
+  $("#fd-tag").innerHTML='<span class="chip '+CJ[q.c].col+'">'+CJ[q.c].short+' · '+fEntry(m)+'</span>';
+  $("#fd-ask").textContent="Future, "+PFULL[PERS[q.i]];
+  $("#fd-sub").textContent = q.c==="sum" ? "type the full form" : "type the ending after "+m.b+"-, the hyphen is optional";
+  $("#fd-verdict").classList.add("hidden");
+  var i=$("#fd-input"); i.value=""; i.disabled=false; i.placeholder=q.c==="sum"?"erō":"-bō";
+  if(i.offsetParent)i.focus();
+  $("#fd-submit").textContent="Check";
+}
+function fdShow(ok){
+  var cell=fdCell(fdCur.c,fdCur.i), m=vByName(FMODEL[fdCur.c]);
+  var v=$("#fd-verdict");
+  v.className="verdict "+(ok?"ok":"bad");
+  v.innerHTML='<span class="mark">'+(ok?"✓":"✗")+'</span><div><b class="lat">'+cell.e+'</b><span class="note">'+
+    esc(fut(m,fdCur.i)+": "+PENG[fdCur.i]+" "+m.gl.split(",")[0]+".")+'</span></div>';
+  v.classList.remove("hidden");
+  $("#fd-input").disabled=true; $("#fd-submit").textContent="Next";
+  fdDots.push(ok); if(fdDots.length>20)fdDots.shift();
+  $("#fd-dots").innerHTML=fdDots.map(function(d){return '<i class="'+(d?"hit":"miss")+'"></i>'}).join("");
+}
+$("#fd-form").addEventListener("submit",function(e){
+  e.preventDefault();
+  if(fdDone){fdNew();return;}
+  var val=$("#fd-input").value; if(!val.trim())return;
+  var ok=accepts(fdCell(fdCur.c,fdCur.i),val,fStrict());
+  fdDone=true; fScore(ok?1:0,1); fdShow(ok);
+});
+$("#fd-skip").addEventListener("click",function(){
+  if(fdDone){fdNew();return;}
+  fdDone=true; fScore(0,1); fdShow(false);
+});
+$("#fd-filters").addEventListener("change",fdNew);
+
+/* conjugate a verb */
+var fcCur=null;
+function fcNew(){
+  var on=fOn("#fc-filters");
+  var pool=VERBS.filter(function(v){return on.indexOf(v.c)>=0&&v!==fcCur});
+  fcCur=pick(pool.length?pool:VERBS);
+  var v=fcCur;
+  $("#fc-entry").textContent=fEntry(v);
+  $("#fc-meta").innerHTML='<span class="chip '+CJ[v.c].col+'">'+CJ[v.c].short+'</span> &nbsp;'+esc(v.gl)+
+    (v.b?' &nbsp;·&nbsp; base <b class="lat">'+v.b+'-</b>':'');
+  $("#fc-score").textContent="";
+  var h='<thead><tr><th class="case"></th><th class="case" style="width:auto">Future</th><th class="case" style="width:auto">Meaning</th></tr></thead><tbody>';
+  PERS.forEach(function(p,i){
+    h+='<tr><th class="case">'+PL[p]+'</th><td><input type="text" data-i="'+i+'" spellcheck="false" aria-label="'+PFULL[p]+'">'+
+      '<span class="solution" data-sol="'+i+'"></span></td><td class="tiny" style="vertical-align:middle">'+
+      esc(PENG[i]+" "+v.gl.split(",")[0])+'</td></tr>';
+  });
+  $("#fc-grid").innerHTML=h+'</tbody>';
+}
+$("#fc-new").addEventListener("click",fcNew);
+$("#fc-filters").addEventListener("change",fcNew);
+$("#fc-check").addEventListener("click",function(){
+  var strict=fStrict(), right=0;
+  $$("#fc-grid input[data-i]").forEach(function(inp){
+    var i=+inp.dataset.i;
+    if(fMark(inp,$('#fc-grid [data-sol="'+i+'"]'),fut(fcCur,i),strict))right++;
+  });
+  fScore(right,6);
+  $("#fc-score").textContent=right+" of 6 correct";
+  $("#fc-score").style.color = right===6 ? "var(--ok)" : "var(--ink-2)";
+});
+
+/* present or future? */
+var FPNOTE={
+  c1:"1st conjugation: the future always has -b- (portābit). The present has none (portat).",
+  c2:"2nd conjugation: the future always has -b- (monēbit). The present has none (monet).",
+  c3:"3rd conjugation: the future has -am or ē (cadam, cadēs); the present has -ō, short i or u (cadō, cadis, cadunt).",
+  c3i:"3rd -iō: the future has -iam or -iē- (faciam, faciēs); the present has -iō, short i or -iunt (faciō, facis, faciunt).",
+  c4:"4th conjugation: the future has -iam or -iē- (dormiam, dormiēs); the present has -iō, long ī or -iunt (dormiō, dormīs, dormiunt).",
+  sum:"sum: erō, eris, erit... are future; sum, es, est... are present."
+};
+var fpCur=null,fpDone=false,fpR=0,fpT=0;
+function fpNew(){
+  var v=pick(VERBS.filter(function(x){return !fpCur||x!==fpCur.v}));
+  var i=Math.floor(Math.random()*6), t=Math.random()<.5?"pres":"fut";
+  fpCur={v:v,i:i,t:t,form:t==="fut"?fut(v,i):pres(v,i)}; fpDone=false;
+  $("#fp-entry").innerHTML='<span class="chip '+CJ[v.c].col+'">'+CJ[v.c].short+'</span> &nbsp;<span class="lat">'+fEntry(v)+'</span> · '+esc(v.gl);
+  $("#fp-form").textContent=fpCur.form;
+  $("#fp-verdict").classList.add("hidden");
+  $$("#fp-opts .opt").forEach(function(o){o.disabled=false;o.classList.remove("is-ok","is-bad");});
+}
+$("#fp-opts").addEventListener("click",function(e){
+  var b=e.target.closest(".opt"); if(!b||fpDone)return;
+  fpDone=true;
+  var ok=b.dataset.t===fpCur.t;
+  $$("#fp-opts .opt").forEach(function(o){
+    o.disabled=true;
+    if(o.dataset.t===fpCur.t)o.classList.add("is-ok"); else if(o===b)o.classList.add("is-bad");
+  });
+  fpT++; if(ok)fpR++; $("#fp-tally").textContent=fpR+" / "+fpT;
+  fScore(ok?1:0,1);
+  var v=fpCur.v, i=fpCur.i, vd=$("#fp-verdict");
+  vd.className="verdict "+(ok?"ok":"bad");
+  vd.innerHTML='<span class="mark">'+(ok?"✓":"✗")+'</span><div><b>'+(fpCur.t==="fut"?"Future":"Present")+
+    ', '+PL[PERS[i]]+'</b><span class="note">Present <b class="lat">'+pres(v,i)+'</b> · future <b class="lat">'+
+    fut(v,i)+'</b>. '+esc(FPNOTE[v.c])+'</span></div>';
+  vd.classList.remove("hidden");
+});
+$("#fp-next").addEventListener("click",fpNew);
+
+/* practice test: one verb per conjugation plus sum */
+var ftVerbs=[], ftDone=false;
+function ftNew(){
+  ftVerbs=["c1","c2","c3","c3i","c4"].map(function(c){return pick(VERBS.filter(function(v){return v.c===c}))});
+  ftVerbs.push(vByName("sum"));
+  ftDone=false;
+  var h='<thead><tr><th class="case"></th>'+ftVerbs.map(function(v){
+    return '<th class="case" style="width:auto;text-align:center">'+CJ[v.c].short+
+      '<br><span class="lat" style="text-transform:none;letter-spacing:0;font-size:13px">'+fEntry(v)+'</span></th>';
+  }).join("")+'</tr></thead><tbody>';
+  PERS.forEach(function(p,i){
+    h+='<tr><th class="case">'+PL[p]+'</th>'+ftVerbs.map(function(v,k){
+      return '<td><input type="text" data-k="'+k+'" data-i="'+i+'" spellcheck="false" aria-label="'+
+        esc(v.v)+' '+PFULL[p]+'"><span class="solution" data-sol="'+k+'-'+i+'"></span></td>';
+    }).join("")+'</tr>';
+  });
+  $("#ft-grid").innerHTML=h+'</tbody>';
+  $("#ft-result").classList.add("hidden");
+  $("#ft-submit").disabled=false;
+}
+$("#ft-new").addEventListener("click",ftNew);
+$("#ft-submit").addEventListener("click",function(){
+  if(ftDone)return;
+  ftDone=true; $("#ft-submit").disabled=true;
+  var strict=fStrict(), right=0, asked=0;
+  $$("#ft-grid input[data-k]").forEach(function(inp){
+    var k=+inp.dataset.k, i=+inp.dataset.i;
+    asked++;
+    if(fMark(inp,$('#ft-grid [data-sol="'+k+'-'+i+'"]'),fut(ftVerbs[k],i),strict))right++;
+  });
+  fScore(right,asked);
+  var pct=Math.round(100*right/asked), v=$("#ft-result");
+  v.className="verdict "+(pct>=90?"ok":"bad");
+  v.innerHTML='<span class="mark">'+pct+'%</span><div><b>'+right+' of '+asked+' forms correct</b>'+
+    '<span class="note">Corrections are under each wrong cell.</span></div>';
+  v.classList.remove("hidden");
+});
+
 /* ---------- init ---------- */
 drNew(); decRender(); ntNew(); renderMisses(); paint();
 aqNew(); adNew(); acNew(); atNew(); agNew(); aeRender(); aRenderMisses();
+fdNew(); fcNew(); fpNew(); ftNew();
 
 function boot(st){
   if(st&&st.view){
