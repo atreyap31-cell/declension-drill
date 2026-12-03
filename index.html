@@ -983,7 +983,9 @@ input[type="text"]:focus{outline:none; border-color:var(--accent); box-shadow:0 
       <div class="stack-sm">
         <h2 style="font-size:20px;font-weight:600">Practice test</h2>
         <p class="tiny" style="max-width:62ch">One verb from each conjugation (1st, 2nd, 3rd, 3rd -iō, 4th) plus <span class="lat">sum</span>.
-          Fill in the whole future tense, then submit.</p>
+          Fill in the whole future tense, then submit. When a cell has the same ending as the cell to its left
+          (<span class="lat">faciam</span> &rarr; <span class="lat">dormiam</span>, both -iam), you can draw an arrow instead:
+          type <b>-&gt;</b> or press <button class="btn" type="button" data-arrow style="padding:2px 10px">&rarr;</button>.</p>
       </div>
       <div class="row">
         <button class="btn" id="ft-new">New test</button>
@@ -2122,6 +2124,10 @@ $("#f-modes").addEventListener("click",function(e){
 $("#v-fut").addEventListener("focusin",function(e){
   if(e.target.matches('input[type="text"]'))aLast=e.target;
 });
+$("#v-fut").addEventListener("input",function(e){
+  if(!e.target.closest("#ft-grid"))return;
+  var v=e.target.value; if(/-+>|=>/.test(v))e.target.value=v.replace(/-+>|=>/g,"→");
+});
 
 /* charts */
 function fChart(title,cell){
@@ -2286,9 +2292,18 @@ $("#ft-submit").addEventListener("click",function(){
   ftDone=true; $("#ft-submit").disabled=true;
   var strict=fStrict(), right=0, asked=0;
   $$("#ft-grid input[data-k]").forEach(function(inp){
-    var k=+inp.dataset.k, i=+inp.dataset.i;
+    var k=+inp.dataset.k, i=+inp.dataset.i, sol=$('#ft-grid [data-sol="'+k+'-'+i+'"]'), want=fut(ftVerbs[k],i);
+    // an arrow means "same ending as the cell to my left"
+    var arrowOK = k>0 && ftVerbs[k].c!=="sum" && CJ[ftVerbs[k].c].fut[i]===CJ[ftVerbs[k-1].c].fut[i];
     asked++;
-    if(fMark(inp,$('#ft-grid [data-sol="'+k+'-'+i+'"]'),fut(ftVerbs[k],i),strict))right++;
+    if(isArrow(inp.value)){
+      inp.classList.toggle("ok",arrowOK); inp.classList.toggle("bad",!arrowOK);
+      sol.textContent = arrowOK ? "✓" : want;
+      sol.style.color = arrowOK ? "var(--ok)" : "var(--bad)";
+      if(arrowOK)right++;
+    }
+    else if(fMark(inp,sol,want,strict))right++;
+    else if(arrowOK)sol.textContent="→ "+want;
   });
   fScore(right,asked);
   var pct=Math.round(100*right/asked), v=$("#ft-result");
